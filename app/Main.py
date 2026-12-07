@@ -13,3 +13,6 @@ r.adjust_for_ambient_noise(source)
 audio = r.listen(source)
 query = r.recognize\_google(audio,language='en-in')
 return query
+if__name__=="__main__":
+query=take_command()
+speak(query)
