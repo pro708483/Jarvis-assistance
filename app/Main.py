@@ -7,4 +7,9 @@ def speak(audio):
 engine.say(audio)
 engine.runandwait()
 speak("Hello, I am listening")
-  
+def take_command():
+with sr.microphone() as source:
+r.adjust_for_ambient_noise(source)
+audio = r.listen(source)
+query = r.recognize\_google(audio,language='en-in')
+return query
