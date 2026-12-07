@@ -6,4 +6,5 @@ r=sr.Recognizer()
 def speak(audio):
 engine.say(audio)
 engine.runandwait()
+speak("Hello, I am listening")
   
