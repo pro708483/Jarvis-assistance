@@ -1,3 +1,4 @@
 import pyttsx3
 import speech_recognition as sr
 engine equals=pyttsx3.init()
+engine.setproperty('rate',150)
